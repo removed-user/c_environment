@@ -1,0 +1,3 @@
+run: `gcc -dumpspecs`
+dump gcc specs, add options like LDFLAGS to the link: section
+then export the path to that file as the variable "GCC_SPECS"
