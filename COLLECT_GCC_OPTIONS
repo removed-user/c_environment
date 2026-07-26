@@ -1,0 +1,1 @@
+When the driver runs a subprocess the environment variable COLLECT_GCC_OPTIONS contains all the driver arguments after all the self specs have been processed. When running with verbose output use it to debug any use of self specs.
