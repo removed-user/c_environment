@@ -15,6 +15,12 @@ gccmakedep
 
 makedepend 
 
+   Upstream
+        `https://gitlab.freedesktop.org/xorg/util/makedepend`
+
+   Personal Copy: 
+     `https://github.com/removed-user/makedepends`
+
 rmkdepend(forked from makedepend)
 
 `https://github.com/removed-user/rmkdepend_source-2`
