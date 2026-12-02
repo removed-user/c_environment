@@ -1,4 +1,8 @@
 # `makedepend` Preprocessor Logic & C Standard Support
+Original/Upstream... 
+
+`https://gitlab.freedesktop.org/xorg/util/makedepend`
+
 
 `makedepend` implements an **ANSI C (C89/C90) subset preprocessor**. Designed in the late 1980s for X11R4/R5, its parser (`parse.c`, `ifparser.c`, and `cppsetup.c`) only evaluates enough preprocessor logic to resolve `#include` paths, skipping full token-pasting or complex macro expansion.
 
